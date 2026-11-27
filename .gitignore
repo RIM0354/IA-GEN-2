@@ -1,0 +1,4 @@
+data/
+images_generees/
+*.pt
+.ipynb_checkpoints/
